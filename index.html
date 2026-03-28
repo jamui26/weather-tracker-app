@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Async Weather Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- MAP -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- CHART -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1> 🌥️ Async Weather Tracker</h1>
+
+        <div class="parent-card">
+
+            <div class="card">
+                <h3>Search City</h3>
+
+                <div class="input-group">
+                    <input id="cityInput" placeholder="Delhi, London">
+                    <button id="clearInput">❌</button>
+                    <button id="searchBtn">Search</button>
+                </div>
+
+                <br>
+
+                <button id="clearAll">Clear All History</button>
+
+                <h3>Search History</h3>
+                <div class="history" id="history"></div>
+            </div>
+
+            <div class="card">
+                <h3>Weather Info</h3>
+                <div id="weather"></div>
+
+                <h3>AQI</h3>
+                <div id="aqi"></div>
+
+                <h3>📍 Map</h3>
+                <div id="map"></div>
+
+                <h3>📊 Graph</h3>
+                <canvas id="weatherChart"></canvas>
+
+                <h3>📅 7 Day Forecast</h3>
+                <div id="weekly"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

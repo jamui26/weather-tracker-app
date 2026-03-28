@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #3b94af, #a7afdc);
+    padding: 20px;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+.parent-card {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: rgb(224, 191, 197);
+    padding: 20px;
+    border-radius: 12px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #BBE0EF;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    gap: 5px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #bbe3f3;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #e00808;
+    color: rgb(238, 241, 244);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.weather-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    margin-bottom: 6px;
+    background: #f9f9f9;
+    border-left: 4px solid #0b0b0a;
+}
+
+.history div {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+}
+
+.small-btn {
+    padding: 3px 8px;
+    font-size: 12px;
+}
+
+/* MAP */
+#map {
+    height: 300px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* GRAPH */
+#weatherChart {
+    max-height: 300px;
+}
+
+/* WEEK */
+.week-card {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    margin: 5px 0;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+@media(max-width:700px){
+    .parent-card {
+        flex-direction: column;
+    }
+}
